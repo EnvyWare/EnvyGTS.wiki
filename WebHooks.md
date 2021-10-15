@@ -97,3 +97,48 @@ Here is an example for the publisher-pokemon.json file:
 }
 ```
 </details>
+
+Placeholders for Pokemon Trades:
+* %seller% - The name of the seller
+* %expires_in% - The time until it expires
+* %price% - The price
+* %species% - The species name
+* %species_lower% - The lowercase species name
+* %friendship% - The friendship percentage level
+* %level%- Pokemon level
+* %gender% - The gender
+* %unbreedable% - If the pokemon is unbreedable
+* %nature% - The nature
+* %ability% - The ability name
+* %untradeable% - If the pokemon is untradeable
+* %iv_percentage% - The total IV percentage
+* %iv_hp% - HP IV of the pokemon
+* %iv_attack% - Attack IV of the pokemon
+* %iv_defence% - Defence IV of the pokemon
+* %iv_spattack% - Special Attack IV of the pokemon
+* %iv_spdefence% - Special Defence IV of the pokemon
+* %iv_speed% - Speed IV of the pokemon
+* %ev_hp% - HP EV of the pokemon
+* %ev_attack% - Attack EV of the pokemon
+* %ev_defence% - Defence EV of the pokemon
+* %ev_spattack% - Special Attack EV of the pokemon
+* %ev_spdefence% - Special Defence EV of the pokemon
+* %ev_speed% - Speed EV of the pokemon
+* %move_1% - The move in slot 1
+* %move_2% - The move in slot 2
+* %move_3% - The move in slot 3
+* %move_4% - The move in slot 4
+* %mew_cloned% - The times mew has been cloned
+* %trio_gemmed% - The times the trio has been gemmed
+* %shiny% - if the pokemon is shiny
+* %form% - Form of the pokemon
+* %size% - Size of the pokemon
+* %custom_texture% - Custom texture of the pokemon
+
+Placeholders for Item Trades:
+* %seller% - The name of the seller
+* %expires_in% - The time until the trade expires
+* %price% - Price of the trade
+* %item% - Name of the item
+* %amount% - The amount of the item
+
