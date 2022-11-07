@@ -37,15 +37,15 @@ Here is an example for the publisher-pokemon.json file:
  
 ```json
 {
-   "url":"https://discord.com/api/webhooks/894597657195061288/DInwuuw2RN9Fh1aKlke3O317A2AgBAQR5h1sf7maWaIun7KPb0N9fUQp-8ubSB4-c4c0",
+   "url": "WEBHOOK-URL-HERE",
    "username":"Reforged GTS",
    "avatar_url": "https://play.pokemonshowdown.com/sprites/ani/%species_lower%.gif",
    "tts": false,
    "icon_url":"https://play.pokemonshowdown.com/sprites/ani/%species_lower%.gif",
    "embeds":[
       {
-         "title":"SALE",
-         "description": "Hello",
+         "title":"NEW LISTING",
+         "description": "By %seller%",
          "url": "https://google.com",
          "color":65280,
          "footer":{
@@ -63,16 +63,16 @@ Here is an example for the publisher-pokemon.json file:
          "fields":[
             {
                "name":"Listing Information -",
-               "value":"Seller: %seller%    •    Price: $%price%\\nExpiration: %expires_in%",
+               "value":"Seller: **%seller%** \\nPrice: **$%price%** \\nExpiration: %expires_in%",
                "inline":false
             },
             {
-               "name":"Info -",
+               "name":"Info:",
                "value":"Pokemon: %species%\\nGender: %gender%\\nLevel: %level%\\nAbility: %ability%\\nUntradeable: %untradeable%\\nUnbreedable: %unbreedable%",
                "inline":true
             },
             {
-               "name":"Stats -",
+               "name":"Stats:",
                "value":"Level: %level%\\nForm: %form%\\nShiny: %shiny%\\nNature: %nature%\\nFriendship: %friendship%",
                "inline":true
             },
@@ -82,12 +82,12 @@ Here is an example for the publisher-pokemon.json file:
                "inline":false
             },
             {
-               "name":"IVs -",
+               "name":"IVs:",
                "value":"%iv_hp%/%iv_attack%/%iv_defence%/%iv_spattack%/%iv_spdefence%/%iv_speed% (%iv_percentage%%)    ",
                "inline":true
             },
             {
-               "name":"EVs -",
+               "name":"EVs:",
                "value":"%ev_hp%/%ev_attack%/%ev_defence%/%ev_spattack%/%ev_spdefence%/%ev_speed%",
                "inline":true
             }
